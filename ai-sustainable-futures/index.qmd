@@ -1,6 +1,5 @@
 ---
 title: "AI for Sustainable Futures"
-subtitle: "Course activities and interactive tools"
 ---
 
 This page hosts interactive activities for **NCO106 AI for Sustainable Futures**, a forthcoming course at the Singapore University of Social Sciences. The course explores how artificial intelligence can support the sustainability of societies, economies, and environments in the future. 

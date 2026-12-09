@@ -5,7 +5,7 @@
 system("quarto render index.qmd")
 system("quarto render research.qmd")
 system("quarto render methods.qmd")
-system("quarto render singapore.qmd")
+#system("quarto render singapore.qmd")
 system("quarto render gue.qmd")
 
 # Teaching: AI for sustainability science (ai-for-ecologists)

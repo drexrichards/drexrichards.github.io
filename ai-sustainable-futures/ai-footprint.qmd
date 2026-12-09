@@ -1,6 +1,5 @@
 ---
 title: "My AI footprint calculator"
-subtitle: "AI for Sustainable Futures Study Unit 4"
 toc: false
 ---
 
