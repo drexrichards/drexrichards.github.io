@@ -235,7 +235,7 @@
     "href": "ai-for-ecologists/index.html#guest-lectures",
     "title": "Teaching",
     "section": "Guest lectures",
-    "text": "Guest lectures\nRecent guest lectures include:\nPrinciples of Ecology for Design. Experimentación y Exploración Proyectual 2. Catholic University of Argentina in Buenos Aires. Download the slides.\nEcosystem services for landscape planning and design. Nanjing Agricultural University. Download the slides."
+    "text": "Guest lectures\nRecent guest lectures include: Simulating human decisions with AI. COMP664 Applied artificial intelligence topics for land use. Masters of Applied AI for Land Use, Lincoln University.\nPrinciples of Ecology for Design. Experimentación y Exploración Proyectual 2. Catholic University of Argentina in Buenos Aires. Download the slides.\nEcosystem services for landscape planning and design. Nanjing Agricultural University. Download the slides."
   },
   {
     "objectID": "ai-for-ecologists/session-1-started.html",
@@ -327,5 +327,47 @@
     "title": "Teaching",
     "section": "Understanding AI",
     "text": "Understanding AI\nI made a simple tool to explore how background prompting can result in large language models providing different results. In the example below, two models are asked to take on different roles as farmers in an environmental simulation. The character that they begin with influences their management priorities.\n\nDownload an R script here to create your own version of the Shiny App, or get in touch."
+  },
+  {
+    "objectID": "ai-for-ecologists/index.html#ai-for-sustainable-futures",
+    "href": "ai-for-ecologists/index.html#ai-for-sustainable-futures",
+    "title": "Teaching",
+    "section": "AI for Sustainable Futures",
+    "text": "AI for Sustainable Futures\nInteractive activities for NCO106 AI for Sustainable Futures, a forthcoming course at the Singapore University of Social Sciences. These tools, include a calculator for estimating the energy, carbon, and water footprint of your own AI use. Go to the course page."
+  },
+  {
+    "objectID": "ai-sustainable-futures/index.html",
+    "href": "ai-sustainable-futures/index.html",
+    "title": "AI for Sustainable Futures",
+    "section": "",
+    "text": "This page hosts interactive activities for NCO106 AI for Sustainable Futures, a forthcoming course at the Singapore University of Social Sciences. The course explores how artificial intelligence can support the sustainability of societies, economies, and environments in the future. Throughout the course, we take a critical approach: asking whether AI works, who it affects, and what its environmental costs are.\nThe tools below accompany some of the study units."
+  },
+  {
+    "objectID": "ai-sustainable-futures/index.html#study-unit-2-trends-in-artificial-intelligence",
+    "href": "ai-sustainable-futures/index.html#study-unit-2-trends-in-artificial-intelligence",
+    "title": "AI for Sustainable Futures",
+    "section": "Study Unit 2: Trends in artificial intelligence",
+    "text": "Study Unit 2: Trends in artificial intelligence\n\nComparing AI models (in-class activity)\nAn interactive tool for comparing the responses of different AI models to the same prompt. Opens in a new site. PLACEHOLDER"
+  },
+  {
+    "objectID": "ai-sustainable-futures/index.html#study-unit-4-impacts-of-ai-on-cities-energy-and-environment",
+    "href": "ai-sustainable-futures/index.html#study-unit-4-impacts-of-ai-on-cities-energy-and-environment",
+    "title": "AI for Sustainable Futures",
+    "section": "Study Unit 4: Impacts of AI on cities, energy, and environment",
+    "text": "Study Unit 4: Impacts of AI on cities, energy, and environment\n\nMy AI footprint calculator This is a tool to estimate the energy, carbon, and water footprint of your own AI use, based on the platforms and settings you use and how often you use them.\n\nMore activities will be added as the course develops."
+  },
+  {
+    "objectID": "ai-sustainable-futures/ai-footprint.html",
+    "href": "ai-sustainable-futures/ai-footprint.html",
+    "title": "My AI footprint calculator",
+    "section": "",
+    "text": "This calculator estimates the environmental footprint of your own use of AI chatbots and image generators. Answer the questions in order, and your results will update in real time.\nYou remain anonymous and your data is not saved or recorded in this tool.\nThe estimates made here use the numbers shown in Study Unit 4, Section 2.1. They are approximate, as the real values depend on the exact model, the length of each conversation, and where in the world your requests are processed."
+  },
+  {
+    "objectID": "ai-sustainable-futures/ai-footprint.html#system-boundaries-and-functional-units",
+    "href": "ai-sustainable-futures/ai-footprint.html#system-boundaries-and-functional-units",
+    "title": "My AI footprint calculator",
+    "section": "System boundaries and functional units",
+    "text": "System boundaries and functional units\nThis calculator estimates only some of the direct impacts of using AI. It does not include other important components such as:\n\nthe energy and emissions from training the models you use\nthe embodied impacts of manufacturing chips, servers, and data centres\nwater used to generate the electricity or manufacture hardware\nthe indirect impacts of AI use\nvideo and audio generation are not included.\n\n\nReferences\nGoogle. (2025). How much energy does Google’s AI use? We did the math. Google Cloud Blog. https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference\nJegham, N., Abdelatti, M., Elmoubarki, L., & Hendawi, A. (2025). How hungry is AI? Benchmarking energy, water, and carbon footprint of LLM inference [Preprint]. arXiv. https://arxiv.org/abs/2505.09598\nLuccioni, A. S., Viguier, S., & Ligozat, A.-L. (2023). Estimating the carbon footprint of BLOOM, a 176B parameter language model. Journal of Machine Learning Research, 24(253), 1–15.\nLuccioni, S., Jernite, Y., & Strubell, E. (2024). Power hungry processing: Watts driving the cost of AI deployment? In Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency (pp. 85–99). https://doi.org/10.1145/3630106.3658542\nStanford University. (2026). The AI Index 2026 annual report. Institute for Human-Centered AI, Stanford University. https://hai.stanford.edu/ai-index/2026-ai-index-report"
   }
 ]

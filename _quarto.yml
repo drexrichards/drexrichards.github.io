@@ -25,6 +25,11 @@ website:
             text: "Session 3: Chatbots"
           - href: ai-for-ecologists/session-4-chatbots-continued.qmd
             text: "Session 4: Chatbots continued"
+          - text: "---"
+          - href: ai-sustainable-futures/index.qmd
+            text: "AI for Sustainable Futures"
+          - href: ai-sustainable-futures/ai-footprint.qmd
+            text: "My AI footprint calculator"
       - href: gue.qmd
         text: Global urban ecosystems
     left:

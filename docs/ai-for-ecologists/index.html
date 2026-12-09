@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Teaching</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f9e6e4d29af3f5f6ee06eaf03ed5edd8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e5f91ad3aecf1eb9d35c53ff38ad6c57.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -138,7 +144,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#introduction-to-ai-for-sustainability-science" id="toc-introduction-to-ai-for-sustainability-science" class="nav-link active" data-scroll-target="#introduction-to-ai-for-sustainability-science">Introduction to AI for sustainability science</a></li>
-  <li><a href="#understanding-ai" id="toc-understanding-ai" class="nav-link" data-scroll-target="#understanding-ai">Understanding AI</a></li>
+  <li><a href="#ai-for-sustainable-futures" id="toc-ai-for-sustainable-futures" class="nav-link" data-scroll-target="#ai-for-sustainable-futures">AI for Sustainable Futures</a></li>
   <li><a href="#modelling-ecosystem-services-using-r" id="toc-modelling-ecosystem-services-using-r" class="nav-link" data-scroll-target="#modelling-ecosystem-services-using-r">Modelling ecosystem services using R</a></li>
   <li><a href="#guest-lectures" id="toc-guest-lectures" class="nav-link" data-scroll-target="#guest-lectures">Guest lectures</a></li>
   </ul>
@@ -181,11 +187,9 @@ Building a basic chatbot and introducing retrieval-augmented generation. <a href
 Improving usability with icons, styling, and disclaimers. <a href="files/session-4-chatbots-continued.R">Download the R script</a></p></li>
 </ul>
 </section>
-<section id="understanding-ai" class="level2">
-<h2 class="anchored" data-anchor-id="understanding-ai">Understanding AI</h2>
-<p>I made a simple tool to explore how background prompting can result in large language models providing different results. In the example below, two models are asked to take on different roles as farmers in an environmental simulation. The character that they begin with influences their management priorities.</p>
-<p><img src="images/promptcompare.png" class="img-fluid"></p>
-<p><a href="files/prompt-compare.R">Download an R script here</a> to create your own version of the Shiny App, or get in touch.</p>
+<section id="ai-for-sustainable-futures" class="level2">
+<h2 class="anchored" data-anchor-id="ai-for-sustainable-futures">AI for Sustainable Futures</h2>
+<p>Interactive activities for NCO106 AI for Sustainable Futures, a forthcoming course at the Singapore University of Social Sciences. These tools, include a calculator for estimating the energy, carbon, and water footprint of your own AI use. <a href="../ai-sustainable-futures/index.html">Go to the course page</a>.</p>
 </section>
 <section id="modelling-ecosystem-services-using-r" class="level2">
 <h2 class="anchored" data-anchor-id="modelling-ecosystem-services-using-r">Modelling ecosystem services using R</h2>
@@ -193,7 +197,7 @@ Improving usability with icons, styling, and disclaimers. <a href="files/session
 </section>
 <section id="guest-lectures" class="level2">
 <h2 class="anchored" data-anchor-id="guest-lectures">Guest lectures</h2>
-<p>Recent guest lectures include:</p>
+<p>Recent guest lectures include: <em>Simulating human decisions with AI</em>. COMP664 Applied artificial intelligence topics for land use. Masters of Applied AI for Land Use, Lincoln University.</p>
 <p><em>Principles of Ecology for Design</em>. Experimentación y Exploración Proyectual 2. Catholic University of Argentina in Buenos Aires. <a href="files/DRR-061025-CUABA.pdf">Download the slides</a>.</p>
 <p><em>Ecosystem services for landscape planning and design</em>. Nanjing Agricultural University. <a href="files/DRR-080725-NAU.pdf">Download the slides</a>.</p>
 
@@ -252,13 +256,14 @@ Improving usability with icons, styling, and disclaimers. <a href="files/session
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

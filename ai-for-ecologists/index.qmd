@@ -6,28 +6,24 @@ My teaching focuses on building practical skills for analysing complex environme
 
 ![](images/presenting.png)
 
-
 ## Introduction to AI for sustainability science
 
 This short course introduces environmental and sustainability scientists to modern AI tools, with a focus on large language models. It is aimed at people who are familiar with the R programming language, but no detailed background knowledge of AI is required. The course focuses on using and understanding the limitations of a range of Generative AI tools and their applications to topics like simulating human land-use decisions, summarising literature, developing retrieval augmented generation (RAG) systems, and building simple chatbots. Recorded presentations and interactive coding sessions will be available in future.
 
--   [Session 1: Overview and getting set up](session-1-started.qmd). Coming soon as a recorded lecture.
+- [Session 1: Overview and getting set up](session-1-started.qmd). Coming soon as a recorded lecture.
 
--   [Session 2: Large Language Models](session-2-llms.qmd)\
-    Introduction to LLMs and simple prompting workflows in R. [Download the R script](files/session-2-llms.R)
+- [Session 2: Large Language Models](session-2-llms.qmd)\
+  Introduction to LLMs and simple prompting workflows in R. [Download the R script](files/session-2-llms.R)
 
--   [Session 3: Chatbots](session-3-chatbots.qmd)\
-    Building a basic chatbot and introducing retrieval-augmented generation. [Download the R script](files/session-3-chatbots.R)
+- [Session 3: Chatbots](session-3-chatbots.qmd)\
+  Building a basic chatbot and introducing retrieval-augmented generation. [Download the R script](files/session-3-chatbots.R)
 
--   [Session 4: Chatbot Interfaces](session-4-chatbots-continued.qmd)\
-    Improving usability with icons, styling, and disclaimers. [Download the R script](files/session-4-chatbots-continued.R)
+- [Session 4: Chatbot Interfaces](session-4-chatbots-continued.qmd)\
+  Improving usability with icons, styling, and disclaimers. [Download the R script](files/session-4-chatbots-continued.R)
 
-## Understanding AI
-I made a simple tool to explore how background prompting can result in large language models providing different results. In the example below, two models are asked to take on different roles as farmers in an environmental simulation. The character that they begin with influences their management priorities.
+## AI for Sustainable Futures
 
-![](images/promptcompare.png)
-
-[Download an R script here](files/prompt-compare.R) to create your own version of the Shiny App, or get in touch. 
+Interactive activities for NCO106 AI for Sustainable Futures, a forthcoming course at the Singapore University of Social Sciences. These tools, include a calculator for estimating the energy, carbon, and water footprint of your own AI use. [Go to the course page](../ai-sustainable-futures/index.qmd).
 
 
 ## Modelling ecosystem services using R
@@ -37,6 +33,7 @@ Short tutorials for understanding how to run ecosystem services models for high-
 ## Guest lectures
 
 Recent guest lectures include:
+*Simulating human decisions with  AI*. COMP664 Applied artificial intelligence topics for land use. Masters of Applied AI for Land Use, Lincoln University. 
 
 *Principles of Ecology for Design*. Experimentación y Exploración Proyectual 2. Catholic University of Argentina in Buenos Aires. [Download the slides](files/DRR-061025-CUABA.pdf).
 

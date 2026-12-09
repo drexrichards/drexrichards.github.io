@@ -1,0 +1,23 @@
+---
+title: "AI for Sustainable Futures"
+subtitle: "Course activities and interactive tools"
+---
+
+This page hosts interactive activities for **NCO106 AI for Sustainable Futures**, a forthcoming course at the Singapore University of Social Sciences. The course explores how artificial intelligence can support the sustainability of societies, economies, and environments in the future. 
+Throughout the course, we take a critical approach: asking whether AI works, who it affects, and what its environmental costs are.
+
+The tools below accompany some of the study units. 
+
+
+## Study Unit 2: Trends in artificial intelligence
+
+- [**Comparing AI models**](https://drexrichards-suss-ai-comparison.share.connect.posit.cloud/) (in-class activity)\
+  An interactive tool for comparing the responses of different AI models to the same prompt. Opens in a new site.
+  PLACEHOLDER
+
+## Study Unit 4: Impacts of AI on cities, energy, and environment
+
+- [**My AI footprint calculator**](ai-footprint.qmd) 
+  This is a tool to estimate the energy, carbon, and water footprint of your own AI use, based on the platforms and settings you use and how often you use them. 
+
+More activities will be added as the course develops.
